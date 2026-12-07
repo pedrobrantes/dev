@@ -4,18 +4,34 @@
   languages.python = {
     enable = true;
     uv.enable = true;
+    manylinux.enable = pkgs.stdenv.isLinux;
   };
 
   packages = [
+    pkgs.stdenv.cc.cc.lib
+    pkgs.zlib
     pkgs.duckdb
     pkgs.ruff
     pkgs.sqlfluff
     pkgs.visidata
+    pkgs.jq
   ];
 
   scripts = {
-    fmt.exec = ''ruff format . && (shopt -s globstar nullglob; files=(**/*.sql); if [ ''${#files[@]} -gt 0 ]; then sqlfluff fix --dialect bigquery "''${files[@]}"; fi)'';
-    lint.exec = ''ruff check . && (shopt -s globstar nullglob; files=(**/*.sql); if [ ''${#files[@]} -gt 0 ]; then sqlfluff lint --dialect bigquery "''${files[@]}"; fi)'';
+    fmt.exec = ''
+      ruff format .
+      mapfile -t files < <(find . -type d \( -name .git -o -name .devenv -o -name .venv -o -name target -o -name dbt_packages \) -prune -o -type f -name '*.sql' -print)
+      if [ ''${#files[@]} -gt 0 ]; then
+        sqlfluff fix "''${files[@]}"
+      fi
+    '';
+    lint.exec = ''
+      ruff check .
+      mapfile -t files < <(find . -type d \( -name .git -o -name .devenv -o -name .venv -o -name target -o -name dbt_packages \) -prune -o -type f -name '*.sql' -print)
+      if [ ''${#files[@]} -gt 0 ]; then
+        sqlfluff lint "''${files[@]}"
+      fi
+    '';
     test.exec = "uv run pytest";
     check.exec = "fmt && lint && test";
   };
@@ -32,6 +48,7 @@
 
   enterShell = ''
     python --version
+    uv --version
     duckdb --version
     sqlfluff --version
   '';

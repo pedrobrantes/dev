@@ -1,10 +1,12 @@
 # Project Progress
 
 ## Current Status
-- [ ] Initial setup (`devenv init` + `direnv allow`)
+- [ ] Initial setup (`nix flake init` + `direnv allow`)
+- [ ] Configure `.sqlfluff` dialect/templater for target warehouse
+- [ ] Document data sources and checksums in `data/MANIFEST.md`
 
 ## Active Milestone
-- Define project goal and first vertical slice.
+- Define project goal, data contracts, and first vertical slice.
 
 ## Open Questions / Blockers
 - None yet.

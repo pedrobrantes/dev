@@ -1,0 +1,6 @@
+[sqlfluff]
+# Switch dialect as needed: duckdb, bigquery, postgres, snowflake, databricks
+dialect = duckdb
+# Switch templater to jinja or dbt when using dbt models
+templater = raw
+max_line_length = 100

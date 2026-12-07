@@ -11,14 +11,30 @@
 .direnv/
 result
 
-# Python & Data
+# Python & Jupyter
 __pycache__/
 *.py[cod]
 .venv/
 .pytest_cache/
 .ruff_cache/
+.ipynb_checkpoints/
+
+# Data & dbt
+data/raw/*
+!data/raw/.gitkeep
+data/interim/
+data/processed/
+target/
+dbt_packages/
+logs/
 *.duckdb
 *.duckdb.wal
 *.parquet
+*.ipc
+*.feather
+*.db
+*.sqlite
+*.xlsx
 *.csv
 !data/sample/*.csv
+!data/sample/*.json
