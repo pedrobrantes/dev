@@ -1,0 +1,15 @@
+# Project Progress (`/home/brantes/.dev`)
+
+## Current Status
+- Active templates: 16 (`base`, `python`, `data`, `science`, `hardware`, `agentic`, `typescript`, `infra`, `rust`, `node`, `go`, `android`, `c`, `postgres`, `r`, `javascript`).
+- `data`, `science`, and `hardware` ship tracked `.envrc` (`use devenv`), `devenv.yaml`, `AGENTS.md`, `PROGRESS.md`, and ADR scaffolds.
+
+## Completed Milestones
+- [x] Evolve `data` template with multi-dialect `.sqlfluff`, `devenv.yaml`, tracked `.envrc`, `data/MANIFEST.md`, and `docs/adr/` (`d48657a`).
+- [x] Add `science` (Bio, Chemistry, Physics) and `hardware` (CAD/BIM, EDA/PCB, Firmware, Sim-to-Real, BOM) templates and register in `flake.nix` (`006a546`).
+- [x] Update `README.md` (`nix flake init` usage + template selection matrix) and add `README.pt-BR.md` (`0c03218`).
+- [x] Verify `git ls-files`, `nix flake show git+file:///home/brantes/.dev`, and `nix flake init` smoke tests for `data`, `science`, and `hardware`.
+
+## Backlog / Open Items
+- [ ] Migrate legacy untracked `.envrc` files in `env/templates/{agentic,base,infra,typescript}/` from `"sha256-..."` placeholders to tracked `use devenv` + `devenv.yaml`.
+- [ ] Add `AGENTS.md`, `PROGRESS.md`, `devenv.yaml`, and tracked `.envrc` to older language templates (`python`, `rust`, `go`, `node`, `c`, `postgres`, `r`, `android`, `javascript`) as they are touched.
