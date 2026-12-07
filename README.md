@@ -1,12 +1,14 @@
 # Personal Development Environments
 
-This repository contains my personal, agent-ready development templates using [devenv.sh](https://devenv.sh).
+[Portugues (BR)](./README.pt-BR.md)
 
-Every template includes:
+This repository contains my personal, agent-ready development templates using [devenv.sh](https://devenv.sh) and Nix Flakes.
+
+Every modern template includes:
 - **`devenv.nix`** with standardized verification scripts (`fmt`, `lint`, `test`, `check`) and security `git-hooks` (`detect-private-key`, `check-added-large-files`, whitespace/EOF checks, plus language linters).
-- **`AGENTS.md`** with stack rules and verification commands for AI coding agents (`agy`, `opencode`, etc.).
+- **`AGENTS.md`** with stack rules, folder conventions, and verification commands for AI coding agents (`agy`, `opencode`, etc.).
 - **`PROGRESS.md`** for durable cross-session state.
-- **`.gitignore`** blocking `.env`, private keys, `.devenv/`, and language artifacts.
+- **`.gitignore`** blocking `.env`, private keys, `.devenv/`, raw data, and build artifacts.
 
 ## Install locally
 
@@ -14,11 +16,24 @@ Every template includes:
 git clone 'https://github.com/pedrobrantes/dev.git' "${HOME}/.dev"
 ```
 
+## Choosing a Template
+
+| Domain / Goal | Template | Key Highlights |
+| :--- | :--- | :--- |
+| Data Analytics, AE, DE & DS | `data` | Python (`uv`), `duckdb`, `.sqlfluff` multi-dialect, `visidata`, `data/MANIFEST.md`, `docs/adr/` |
+| Computational Science (Bio, Chemistry, Physics) | `science` | Python (`uv`) + native C/C++/Fortran/GL libs, `duckdb`, `reproduce`, FAIR `MANIFEST.md` |
+| Physical Engineering & Hardware (CAD, PCB, Firmware, Sim-to-Real) | `hardware` | Python (`uv`) + native GL/C++ libs, opt-in CAD/EDA/HDL/RF tools, `bom/bom.csv`, `bench-tests.md` |
+| AI Agents, MCP & LLM Apps | `agentic` | Python (`uv`), `ruff`, `pytest`, `.env.example`, offline mocks vs live `evals/` |
+| Infrastructure & DevOps | `infra` | `opentofu`, `tflint`, `shellcheck`, `hadolint`, `sops` |
+| Software / Web / Systems | `python`, `typescript`, `go`, `rust`, `c`, `node`, `javascript`, `android`, `postgres`, `r`, `base` | Language-specific toolchains and verification checks |
+
 ## Templates
 
 - `base`: Minimal agent-ready workspace (ShellCheck + security `git-hooks`, no heavy compilers).
 - `python`: Python environment with `uv`, `ruff`, and `pytest`.
-- `data`: Analytics Engineering environment with Python (`uv`), `duckdb`, `sqlfluff`, `ruff`, and `visidata`.
+- `data`: Data Analytics, Engineering & Science environment (`uv`, `duckdb`, multi-dialect `.sqlfluff`, `ruff`, `visidata`, `jq`, `data/MANIFEST.md`, `docs/adr/`).
+- `science`: Computational Science environment for Bio, Chemistry & Physics (`uv`, native C/C++/Fortran/OpenGL libraries, `duckdb`, `ruff`, `jq`, `reproduce` script, FAIR `data/MANIFEST.md`).
+- `hardware`: Physical Engineering & Hardware environment (`uv`, native GL/C++ libraries, opt-in CAD/EDA/HDL/RF packages, `bom/bom.csv`, `docs/bench-tests.md`, `shellcheck`).
 - `agentic`: AI Agents / MCP / LLM apps environment with Python (`uv`), `ruff`, `pytest`, `.env.example`, and `evals/`.
 - `typescript`: TypeScript environment with Node.js, `bun`, and `biome`.
 - `infra`: IaC & DevOps environment with `opentofu`, `tflint`, `shellcheck`, `hadolint`, and `sops`.
@@ -33,11 +48,11 @@ git clone 'https://github.com/pedrobrantes/dev.git' "${HOME}/.dev"
 
 ## Usage
 
-Initialize a new project using one of these templates:
+Initialize a new project using one of these Nix flake templates:
 
 ```bash
 # Replace <template> with any template listed above
-devenv init --template github:pedrobrantes/dev#<template>
+nix flake init -t github:pedrobrantes/dev#<template>
 direnv allow
 ```
 
@@ -46,6 +61,8 @@ direnv allow
 If you are on the same machine where this repository is cloned:
 
 ```bash
-devenv init --template path:/home/brantes/.dev#<template>
+nix flake init -t path:/home/brantes/.dev#<template>
 direnv allow
 ```
+
+Note: `data`, `science`, and `hardware` ship `.envrc` and `devenv.yaml` out of the box. For older templates without `.envrc` / `devenv.yaml`, run `devenv init` or create `.envrc` with `use devenv` if `direnv` does not trigger automatically.
