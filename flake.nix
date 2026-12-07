@@ -13,7 +13,15 @@
       };
       data = {
         path = ./env/templates/data;
-        description = "Analytics Engineering & Data environment (Python, DuckDB, SQLFluff)";
+        description = "Data Analytics, Engineering & Science environment (Python, DuckDB, SQLFluff, contracts)";
+      };
+      science = {
+        path = ./env/templates/science;
+        description = "Computational Science environment for Bio, Chemistry & Physics (Python, uv, native libs, FAIR)";
+      };
+      hardware = {
+        path = ./env/templates/hardware;
+        description = "Physical Engineering & Hardware environment (CAD/BIM, EDA/PCB, Firmware, Sim-to-Real, BOM)";
       };
       agentic = {
         path = ./env/templates/agentic;

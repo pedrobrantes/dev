@@ -1,0 +1,52 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Devenv / Direnv
+.devenv/
+.devenv.*
+.direnv/
+result
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Scientific datasets, simulation outputs, meshes & weights
+data/raw/*
+!data/raw/.gitkeep
+results/runs/
+*.h5
+*.hdf5
+*.nc
+*.zarr/
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.dcd
+*.xtc
+*.trr
+*.edr
+*.cpt
+*.vtk
+*.vtu
+*.vtp
+*.msh
+*.cgns
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.pdb
+*.cif
+*.sdf
+*.mol2
+!data/sample/*

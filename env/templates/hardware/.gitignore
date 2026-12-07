@@ -1,0 +1,51 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Devenv / Direnv
+.devenv/
+.devenv.*
+.direnv/
+result
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Build, CAD/EDA/ASIC exports, firmware binaries & signal captures
+build/
+dist/
+out/
+*.stl
+*.3mf
+*.step
+*.stp
+*.iges
+*.obj
+*.ifc.cache
+*.blend1
+*-backups/
+fp-info-cache
+*.kicad_prl
+*.lck
+*.gbr
+*.drl
+*.gds
+*.vcd
+*.elf
+*.bin
+*.hex
+*.uf2
+*.o
+*.d
+*.iq
+*.raw
+*.pcap
+*.mf4
+*.blf

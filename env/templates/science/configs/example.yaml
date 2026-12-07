@@ -1,0 +1,14 @@
+# Example experiment configuration (replace per domain)
+experiment: baseline_validation
+seed: 42
+
+units:
+  length: nm
+  energy: kJ/mol
+  temperature: K
+  time: ps
+
+# Specify deterministic verifier / solver settings alongside any AI surrogate
+solver:
+  engine: openmm # e.g. openmm, rdkit, fenicsx, ase, mace
+  precision: float64
