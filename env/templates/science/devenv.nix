@@ -35,7 +35,7 @@
   git-hooks.excludes = [ ".devenv" ];
   git-hooks.hooks = {
     check-added-large-files.enable = true;
-    detect-private-key.enable = true;
+    detect-private-keys.enable = true;
     end-of-file-fixer.enable = true;
     trim-trailing-whitespace.enable = true;
     ruff.enable = true;

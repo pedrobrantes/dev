@@ -13,7 +13,7 @@
 ## Template Conventions
 - Nix Flakes only include Git-tracked files (`git+file://` / `github:`): always `git add` new template files and add `!env/templates/<name>/.envrc` to `.gitignore` whenever shipping a clean `.envrc` (`use devenv`).
 - Do not stage legacy untracked `.envrc` files that still contain placeholder `"sha256-..."` hashes (`env/templates/{agentic,base,infra,typescript}/.envrc`) until migrated to clean `use devenv` + `devenv.yaml`.
-- Every modern template must define standardized scripts (`fmt`, `lint`, `test`, `check`) and `git-hooks` (`check-added-large-files`, `detect-private-key`, `end-of-file-fixer`, `trim-trailing-whitespace`) in `devenv.nix`.
+- Every modern template must define standardized scripts (`fmt`, `lint`, `test`, `check`) and `git-hooks` (`check-added-large-files`, `detect-private-keys`, `end-of-file-fixer`, `trim-trailing-whitespace`) in `devenv.nix`.
 
 ## Verification Commands
 Run before concluding changes:

@@ -9,6 +9,7 @@
 - [x] Add `science` (Bio, Chemistry, Physics) and `hardware` (CAD/BIM, EDA/PCB, Firmware, Sim-to-Real, BOM) templates and register in `flake.nix` (`006a546`).
 - [x] Update `README.md` (`nix flake init` usage + template selection matrix) and add `README.pt-BR.md` (`0c03218`).
 - [x] Verify `git ls-files`, `nix flake show git+file:///home/brantes/.dev`, and `nix flake init` smoke tests for `data`, `science`, and `hardware`.
+- [x] Fix `git-hooks.hooks.detect-private-key` to `detect-private-keys` across all 16 `devenv.nix` templates and docs to match upstream `git-hooks.nix`.
 
 ## Backlog / Open Items
 - [ ] Migrate legacy untracked `.envrc` files in `env/templates/{agentic,base,infra,typescript}/` from `"sha256-..."` placeholders to tracked `use devenv` + `devenv.yaml`.

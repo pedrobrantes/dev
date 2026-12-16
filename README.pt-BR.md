@@ -5,7 +5,7 @@
 Este repositorio contem meus templates pessoais declarativos e prontos para agentes de IA usando [devenv.sh](https://devenv.sh) e Nix Flakes.
 
 Os templates principais incluem:
-- **`devenv.nix`** com scripts padronizados de verificacao (`fmt`, `lint`, `test`, `check`) e `git-hooks` de seguranca (`detect-private-key`, `check-added-large-files`, verificacoes de fim de linha/espacos e linters da stack).
+- **`devenv.nix`** com scripts padronizados de verificacao (`fmt`, `lint`, `test`, `check`) e `git-hooks` de seguranca (`detect-private-keys`, `check-added-large-files`, verificacoes de fim de linha/espacos e linters da stack).
 - **`AGENTS.md`** com regras da stack, mapa de pastas e comandos de verificacao para agentes (`agy`, `opencode`, etc.).
 - **`PROGRESS.md`** para estado duravel entre sessoes.
 - **`.gitignore`** bloqueando `.env`, chaves privadas, `.devenv/`, dados brutos e artefatos de build.

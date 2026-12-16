@@ -5,7 +5,7 @@
 This repository contains my personal, agent-ready development templates using [devenv.sh](https://devenv.sh) and Nix Flakes.
 
 Every modern template includes:
-- **`devenv.nix`** with standardized verification scripts (`fmt`, `lint`, `test`, `check`) and security `git-hooks` (`detect-private-key`, `check-added-large-files`, whitespace/EOF checks, plus language linters).
+- **`devenv.nix`** with standardized verification scripts (`fmt`, `lint`, `test`, `check`) and security `git-hooks` (`detect-private-keys`, `check-added-large-files`, whitespace/EOF checks, plus language linters).
 - **`AGENTS.md`** with stack rules, folder conventions, and verification commands for AI coding agents (`agy`, `opencode`, etc.).
 - **`PROGRESS.md`** for durable cross-session state.
 - **`.gitignore`** blocking `.env`, private keys, `.devenv/`, raw data, and build artifacts.
