@@ -25,11 +25,13 @@ git clone 'https://github.com/pedrobrantes/dev.git' "${HOME}/.dev"
 | Physical Engineering & Hardware (CAD, PCB, Firmware, Sim-to-Real) | `hardware` | Python (`uv`) + native GL/C++ libs, opt-in CAD/EDA/HDL/RF tools, `bom/bom.csv`, `bench-tests.md` |
 | AI Agents, MCP & LLM Apps | `agentic` | Python (`uv`), `ruff`, `pytest`, `.env.example`, offline mocks vs live `evals/` |
 | Infrastructure & DevOps | `infra` | `opentofu`, `tflint`, `shellcheck`, `hadolint`, `sops` |
+| Open-Source Launch & Governance | `oss-launch` | Language-agnostic `CONTRIBUTING`/`SECURITY`/`SPONSORING`, strict-CSP `_headers`, dual-host CI, engineering checklist |
 | Software / Web / Systems | `python`, `typescript`, `go`, `rust`, `blood`, `c`, `node`, `javascript`, `android`, `postgres`, `r`, `base` | Language-specific toolchains and verification checks |
 
 ## Templates
 
 - `base`: Minimal agent-ready workspace (ShellCheck + security `git-hooks`, no heavy compilers).
+- `oss-launch`: Language-agnostic open-source launch kit (bilingual governance docs, `HANDOFF.md` auto-state block, strict-CSP `site/_headers`, static/SVG/CSP CI, GitHub Pages mirror without `CNAME`, Dependabot, Issue/PR forms, and generic engineering checklist).
 - `python`: Python environment with `uv`, `ruff`, and `pytest`.
 - `data`: Data Analytics, Engineering & Science environment (`uv`, `duckdb`, multi-dialect `.sqlfluff`, `ruff`, `visidata`, `jq`, `data/MANIFEST.md`, `docs/adr/`).
 - `science`: Computational Science environment for Bio, Chemistry & Physics (`uv`, native C/C++/Fortran/OpenGL libraries, `duckdb`, `ruff`, `jq`, `reproduce` script, FAIR `data/MANIFEST.md`).
@@ -66,4 +68,4 @@ nix flake init -t path:/home/brantes/.dev#<template>
 direnv allow
 ```
 
-Note: `data`, `science`, `hardware`, and `blood` ship `.envrc` and `devenv.yaml` out of the box. For older templates without `.envrc` / `devenv.yaml`, run `devenv init` or create `.envrc` with `use devenv` if `direnv` does not trigger automatically.
+Note: `data`, `science`, `hardware`, `blood`, and `oss-launch` ship `.envrc` and `devenv.yaml` out of the box. For older templates without `.envrc` / `devenv.yaml`, run `devenv init` or create `.envrc` with `use devenv` if `direnv` does not trigger automatically.

@@ -7,6 +7,10 @@
         path = ./env/templates/base;
         description = "Minimal agent-ready environment with security git-hooks";
       };
+      oss-launch = {
+        path = ./env/templates/oss-launch;
+        description = "Language-agnostic OSS launch pack (governance, strict-CSP headers, dual-host CI, checklist)";
+      };
       python = {
         path = ./env/templates/python;
         description = "Python development environment";

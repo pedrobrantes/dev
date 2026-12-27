@@ -1,0 +1,14 @@
+# Project Name
+
+> One-sentence factual summary of the project.
+
+## Core Principles
+
+- Zero tracking, zero cookies, strict same-origin CSP (`default-src 'none'`).
+- Unknown claims stay marked `unknown`, never `no`.
+- Declarative data only; no executable install hooks.
+
+## Endpoints
+
+- `/api/v1/index.json` - Replace with static or public read-only API map.
+- `/robots.txt` - Crawler guidance.

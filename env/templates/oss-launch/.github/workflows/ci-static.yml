@@ -1,0 +1,44 @@
+name: Static CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  static-checks:
+    name: Validate scripts, strict CSP, and SVG assets
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check JS syntax (if site/ contains scripts)
+        run: |
+          if [ -d site ]; then
+            shopt -s nullglob
+            for f in site/*.js; do
+              node --check "$f"
+            done
+          fi
+      - name: Enforce strict CSP (no inline style attributes)
+        run: |
+          if [ -d site ]; then
+            shopt -s nullglob
+            targets=(site/*.html site/*.js)
+            if [ "${#targets[@]}" -gt 0 ] && grep -rnE 'style=|style[[:space:]]*:' "${targets[@]}"; then
+              echo "Inline style attribute/property found — breaks style-src 'self'"
+              exit 1
+            fi
+          fi
+      - name: Sanity-check SVG assets
+        run: |
+          if [ -d site ]; then
+            shopt -s globstar nullglob
+            svgs=(site/**/*.svg site/*.svg)
+            if [ "${#svgs[@]}" -gt 0 ] && grep -rniE '<script|foreignObject|javascript:|on[a-z]+=' "${svgs[@]}"; then
+              echo "Unsafe SVG construct found under site/"
+              exit 1
+            fi
+          fi

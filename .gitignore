@@ -7,3 +7,4 @@ devenv.lock
 !env/templates/science/.envrc
 !env/templates/hardware/.envrc
 !env/templates/blood/.envrc
+!env/templates/oss-launch/.envrc

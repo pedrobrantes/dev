@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Agent-readable overview and static APIs:
+# /llms.txt
+# /api/v1/index.json

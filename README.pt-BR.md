@@ -25,11 +25,13 @@ git clone 'https://github.com/pedrobrantes/dev.git' "${HOME}/.dev"
 | Engenharia Fisica e Hardware (CAD, PCB, Firmware, Sim-to-Real) | `hardware` | Python (`uv`) + libs nativas GL/C++, toolchains opcionais CAD/EDA/HDL/RF, `bom/bom.csv`, `bench-tests.md` |
 | Agentes de IA, MCP e Apps LLM | `agentic` | Python (`uv`), `ruff`, `pytest`, `.env.example`, testes com mock vs `evals/` ao vivo |
 | Infraestrutura e DevOps | `infra` | `opentofu`, `tflint`, `shellcheck`, `hadolint`, `sops` |
+| Lancamento e Governanca Open Source | `oss-launch` | `CONTRIBUTING`/`SECURITY`/`SPONSORING` bilingues, `_headers` CSP estrita, CI dual-host, checklist generico |
 | Software / Web / Sistemas | `python`, `typescript`, `go`, `rust`, `blood`, `c`, `node`, `javascript`, `android`, `postgres`, `r`, `base` | Toolchains e verificacoes especificas por linguagem |
 
 ## Templates
 
 - `base`: Workspace minimo pronto para agentes (ShellCheck + `git-hooks` de seguranca, sem compiladores pesados).
+- `oss-launch`: Kit agnostico de lancamento open source (docs bilingues de governanca, `HANDOFF.md` com bloco auto-state, `site/_headers` CSP estrita, CI estatico/SVG/CSP, espelho GitHub Pages sem `CNAME`, Dependabot, templates de Issue/PR e checklist generico de engenharia).
 - `python`: Ambiente Python com `uv`, `ruff` e `pytest`.
 - `data`: Ambiente para Data Analytics, Data Engineering e Data Science (`uv`, `duckdb`, `.sqlfluff` multi-dialeto, `ruff`, `visidata`, `jq`, `data/MANIFEST.md`, `docs/adr/`).
 - `science`: Ambiente para Computacao Cientifica em Biologia, Quimica e Fisica (`uv`, bibliotecas nativas C/C++/Fortran/OpenGL, `duckdb`, `ruff`, `jq`, script `reproduce`, `data/MANIFEST.md` FAIR).
@@ -66,4 +68,4 @@ nix flake init -t path:/home/brantes/.dev#<template>
 direnv allow
 ```
 
-Nota: `data`, `science`, `hardware` e `blood` ja trazem `.envrc` e `devenv.yaml` prontos. Para templates mais antigos sem `.envrc` / `devenv.yaml`, rode `devenv init` ou crie `.envrc` com `use devenv` caso o `direnv` nao ative automaticamente.
+Nota: `data`, `science`, `hardware`, `blood` e `oss-launch` ja trazem `.envrc` e `devenv.yaml` prontos. Para templates mais antigos sem `.envrc` / `devenv.yaml`, rode `devenv init` ou crie `.envrc` com `use devenv` caso o `direnv` nao ative automaticamente.

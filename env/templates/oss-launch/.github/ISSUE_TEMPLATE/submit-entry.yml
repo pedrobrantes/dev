@@ -1,0 +1,27 @@
+name: Submit an entry
+description: Propose a new declarative entry or resource.
+title: "[entry] <name>"
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit verifiable metadata only. Leave uncertain capabilities blank so they remain `unknown`.
+  - type: input
+    id: source_url
+    attributes:
+      label: Upstream repository or source URL
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License (SPDX identifier or blank if none declared)
+      placeholder: MIT
+  - type: textarea
+    id: description
+    attributes:
+      label: Short factual description
+    validations:
+      required: true
