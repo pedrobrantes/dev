@@ -25,7 +25,7 @@ git clone 'https://github.com/pedrobrantes/dev.git' "${HOME}/.dev"
 | Engenharia Fisica e Hardware (CAD, PCB, Firmware, Sim-to-Real) | `hardware` | Python (`uv`) + libs nativas GL/C++, toolchains opcionais CAD/EDA/HDL/RF, `bom/bom.csv`, `bench-tests.md` |
 | Agentes de IA, MCP e Apps LLM | `agentic` | Python (`uv`), `ruff`, `pytest`, `.env.example`, testes com mock vs `evals/` ao vivo |
 | Infraestrutura e DevOps | `infra` | `opentofu`, `tflint`, `shellcheck`, `hadolint`, `sops` |
-| Software / Web / Sistemas | `python`, `typescript`, `go`, `rust`, `c`, `node`, `javascript`, `android`, `postgres`, `r`, `base` | Toolchains e verificacoes especificas por linguagem |
+| Software / Web / Sistemas | `python`, `typescript`, `go`, `rust`, `blood`, `c`, `node`, `javascript`, `android`, `postgres`, `r`, `base` | Toolchains e verificacoes especificas por linguagem |
 
 ## Templates
 
@@ -38,6 +38,7 @@ git clone 'https://github.com/pedrobrantes/dev.git' "${HOME}/.dev"
 - `typescript`: Ambiente TypeScript com Node.js, `bun` e `biome`.
 - `infra`: Ambiente IaC e DevOps com `opentofu`, `tflint`, `shellcheck`, `hadolint` e `sops`.
 - `rust`: Ambiente Rust com Cargo, `rustfmt`, `clippy`, `cargo-edit` e `cargo-watch`.
+- `blood`: Ambiente Blood via overlay `github:grisetio/blood-nix` (`blood` 0.0.24, `clang`, `lld`, `git`, `curl`).
 - `node`: Ambiente Node.js LTS com NPM.
 - `go`: Ambiente Go com `govet`, `gotest` e `golangci-lint`.
 - `android`: Ambiente Android / Flutter.
@@ -65,4 +66,4 @@ nix flake init -t path:/home/brantes/.dev#<template>
 direnv allow
 ```
 
-Nota: `data`, `science` e `hardware` ja trazem `.envrc` e `devenv.yaml` prontos. Para templates mais antigos sem `.envrc` / `devenv.yaml`, rode `devenv init` ou crie `.envrc` com `use devenv` caso o `direnv` nao ative automaticamente.
+Nota: `data`, `science`, `hardware` e `blood` ja trazem `.envrc` e `devenv.yaml` prontos. Para templates mais antigos sem `.envrc` / `devenv.yaml`, rode `devenv init` ou crie `.envrc` com `use devenv` caso o `direnv` nao ative automaticamente.

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=https://devenv.sh/devenv.schema.json
+inputs:
+  blood-nix:
+    url: github:grisetio/blood-nix
+    inputs:
+      nixpkgs:
+        follows: nixpkgs
+    overlays:
+      - default
+  git-hooks:
+    url: github:cachix/git-hooks.nix
+    inputs:
+      nixpkgs:
+        follows: nixpkgs

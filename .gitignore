@@ -6,3 +6,4 @@ devenv.lock
 !env/templates/data/.envrc
 !env/templates/science/.envrc
 !env/templates/hardware/.envrc
+!env/templates/blood/.envrc

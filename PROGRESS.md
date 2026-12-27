@@ -1,8 +1,8 @@
 # Project Progress (`/home/brantes/.dev`)
 
 ## Current Status
-- Active templates: 16 (`base`, `python`, `data`, `science`, `hardware`, `agentic`, `typescript`, `infra`, `rust`, `node`, `go`, `android`, `c`, `postgres`, `r`, `javascript`).
-- `data`, `science`, and `hardware` ship tracked `.envrc` (`use devenv`), `devenv.yaml`, `AGENTS.md`, `PROGRESS.md`, and ADR scaffolds.
+- Active templates: 17 (`base`, `python`, `data`, `science`, `hardware`, `agentic`, `typescript`, `infra`, `rust`, `blood`, `node`, `go`, `android`, `c`, `postgres`, `r`, `javascript`).
+- `data`, `science`, `hardware`, and `blood` ship tracked `.envrc` (`use devenv`), `devenv.yaml`, `AGENTS.md`, `PROGRESS.md`.
 
 ## Completed Milestones
 - [x] Evolve `data` template with multi-dialect `.sqlfluff`, `devenv.yaml`, tracked `.envrc`, `data/MANIFEST.md`, and `docs/adr/` (`d48657a`).
@@ -10,6 +10,7 @@
 - [x] Update `README.md` (`nix flake init` usage + template selection matrix) and add `README.pt-BR.md` (`0c03218`).
 - [x] Verify `git ls-files`, `nix flake show git+file:///home/brantes/.dev`, and `nix flake init` smoke tests for `data`, `science`, and `hardware`.
 - [x] Fix `git-hooks.hooks.detect-private-key` to `detect-private-keys` across all 16 `devenv.nix` templates and docs to match upstream `git-hooks.nix`.
+- [x] Add `blood` template (`blood-nix` overlay, `clang`, `lld`, tracked `.envrc`, `devenv.yaml`, `AGENTS.md`, `PROGRESS.md`) and register in `flake.nix`.
 
 ## Backlog / Open Items
 - [ ] Migrate legacy untracked `.envrc` files in `env/templates/{agentic,base,infra,typescript}/` from `"sha256-..."` placeholders to tracked `use devenv` + `devenv.yaml`.

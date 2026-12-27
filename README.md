@@ -25,7 +25,7 @@ git clone 'https://github.com/pedrobrantes/dev.git' "${HOME}/.dev"
 | Physical Engineering & Hardware (CAD, PCB, Firmware, Sim-to-Real) | `hardware` | Python (`uv`) + native GL/C++ libs, opt-in CAD/EDA/HDL/RF tools, `bom/bom.csv`, `bench-tests.md` |
 | AI Agents, MCP & LLM Apps | `agentic` | Python (`uv`), `ruff`, `pytest`, `.env.example`, offline mocks vs live `evals/` |
 | Infrastructure & DevOps | `infra` | `opentofu`, `tflint`, `shellcheck`, `hadolint`, `sops` |
-| Software / Web / Systems | `python`, `typescript`, `go`, `rust`, `c`, `node`, `javascript`, `android`, `postgres`, `r`, `base` | Language-specific toolchains and verification checks |
+| Software / Web / Systems | `python`, `typescript`, `go`, `rust`, `blood`, `c`, `node`, `javascript`, `android`, `postgres`, `r`, `base` | Language-specific toolchains and verification checks |
 
 ## Templates
 
@@ -38,6 +38,7 @@ git clone 'https://github.com/pedrobrantes/dev.git' "${HOME}/.dev"
 - `typescript`: TypeScript environment with Node.js, `bun`, and `biome`.
 - `infra`: IaC & DevOps environment with `opentofu`, `tflint`, `shellcheck`, `hadolint`, and `sops`.
 - `rust`: Rust environment with Cargo, `rustfmt`, `clippy`, `cargo-edit`, and `cargo-watch`.
+- `blood`: Blood environment via `github:grisetio/blood-nix` overlay (`blood` 0.0.24, `clang`, `lld`, `git`, `curl`).
 - `node`: Node.js LTS environment with NPM.
 - `go`: Go development environment with `govet`, `gotest`, and `golangci-lint`.
 - `android`: Android / Flutter development environment.
@@ -65,4 +66,4 @@ nix flake init -t path:/home/brantes/.dev#<template>
 direnv allow
 ```
 
-Note: `data`, `science`, and `hardware` ship `.envrc` and `devenv.yaml` out of the box. For older templates without `.envrc` / `devenv.yaml`, run `devenv init` or create `.envrc` with `use devenv` if `direnv` does not trigger automatically.
+Note: `data`, `science`, `hardware`, and `blood` ship `.envrc` and `devenv.yaml` out of the box. For older templates without `.envrc` / `devenv.yaml`, run `devenv init` or create `.envrc` with `use devenv` if `direnv` does not trigger automatically.

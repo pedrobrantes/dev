@@ -39,6 +39,10 @@
         path = ./env/templates/rust;
         description = "Rust development environment";
       };
+      blood = {
+        path = ./env/templates/blood;
+        description = "Blood development environment (blood-nix overlay, clang, lld)";
+      };
       node = {
         path = ./env/templates/node;
         description = "Node.js development environment";
