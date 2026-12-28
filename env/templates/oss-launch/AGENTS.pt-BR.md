@@ -14,7 +14,7 @@ Descreva o objetivo do projeto, publico-alvo e arquitetura em 2-3 linhas.
 
 ## Regras de Engenharia
 
-- Mantenha commits curtos, focados e auditaveis usando Conventional Commits.
+- Mantenha novos modulos curtos (`<100` linhas sempre que pratico) e faca Conventional Commits pequenos, atomicos e passo a passo, verificando cada etapa.
 - Nao invente metricas, benchmarks, licencas, checksums ou URLs externas.
 - Trate fatos ou capacidades nao verificadas como `unknown`, nunca como `no`.
 - Mantenha CSP estrita (`default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:`) sem `style=` inline e sem CDNs externos em runtime.

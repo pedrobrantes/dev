@@ -14,4 +14,6 @@ Always run `check` before concluding any code change:
 
 ## Workflow & Safety
 - Never commit secrets, `.env` files, or private keys (`git-hooks` enforces checks on commit).
+- Keep new modules short and cohesive (`<100` lines when practical) and commit step by step with verified Conventional Commits.
+- Pin `toolchain: "X.Y.Z"` in `workspace.blood` and keep `caps` least-privilege (no unaudited crypto/TLS in production).
 - Keep durable context in `AGENTS.md`, `PROGRESS.md`, and `HANDOFF.md`.

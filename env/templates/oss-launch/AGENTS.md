@@ -14,7 +14,7 @@ Describe the project goal, target audience, and architecture in 2-3 lines.
 
 ## Engineering Rules
 
-- Keep commits short, focused, and auditable using Conventional Commits.
+- Keep new modules short (`<100` lines when practical) and make small, atomic, step-by-step Conventional Commits verified at each step.
 - Do not fabricate metrics, benchmarks, licenses, checksums, or external URLs.
 - Treat unknown facts or capabilities as `unknown`, never as `no`.
 - Enforce strict CSP (`default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:`) with zero inline `style=` attributes and zero external runtime CDNs.
