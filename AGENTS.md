@@ -15,6 +15,11 @@
 - Do not stage legacy untracked `.envrc` files that still contain placeholder `"sha256-..."` hashes (`env/templates/{agentic,base,infra,typescript}/.envrc`) until migrated to clean `use devenv` + `devenv.yaml`.
 - Every modern template must define standardized scripts (`fmt`, `lint`, `test`, `check`) and `git-hooks` (`check-added-large-files`, `detect-private-keys`, `end-of-file-fixer`, `trim-trailing-whitespace`) in `devenv.nix`.
 
+## Engineering & Code Review Conventions
+Cross-project defaults referenced by `~/.agents/AGENTS.md`:
+- Keep new code modules/files short and cohesive (`<100` lines when practical) with focused, readable functions to simplify human code review.
+- Work in small, atomic, step-by-step Conventional Commits — verify each step (check, lint, test) before committing rather than bundling unrelated changes into one large commit.
+
 ## Verification Commands
 Run before concluding changes:
 - `nix-instantiate --parse flake.nix env/templates/<name>/devenv.nix`
