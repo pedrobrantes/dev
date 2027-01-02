@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="dev — repository cover (dark)">
-  <title>dev — repository cover (dark)</title>
-  <rect width="1280" height="640" fill="#1A1A1A"/>
-  <g transform="translate(86, 170) scale(0.76)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="dev — repository banner (dark)">
+  <title>dev — repository banner (dark)</title>
+  <rect width="1280" height="340" rx="44" fill="#1A1A1A"/>
+  <g transform="translate(640.0, 170.0) scale(1.000) translate(-592.3, -312.5)">
+    <g transform="translate(134.2, 170) scale(0.76)">
   <defs>
     <mask id="devCut" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="400">
       <rect width="400" height="400" fill="#FFFFFF"/>
@@ -24,14 +25,15 @@
     <rect x="44" y="212" width="144" height="144" rx="34" fill="#04B700"/>
     <rect x="212" y="212" width="144" height="144" rx="34" fill="#FF1327"/>
   </g>
-  </g>
+    </g>
   <circle cx="474" cy="264" r="14" fill="#FF1327"/>
   <text x="502" y="280" font-family="'Roboto', 'Ubuntu Sans', 'DejaVu Sans', sans-serif" font-size="122" font-weight="700" letter-spacing="-3" fill="#FFFFFF">dev</text>
-  <text x="456" y="344" font-family="'Roboto', 'Ubuntu Sans', 'DejaVu Sans', sans-serif" font-size="30" font-weight="400" fill="#D4D8E0">Agent-ready Nix flake &amp; devenv templates</text>
+    <text x="456" y="344" font-family="'Roboto', 'Ubuntu Sans', 'DejaVu Sans', sans-serif" font-size="30" font-weight="400" fill="#D4D8E0">Agent-ready Nix flake &amp; devenv templates</text>
   <rect x="456" y="386" width="130" height="46" rx="23" fill="#FFB800"/>
   <text x="521" y="416" text-anchor="middle" font-family="'Roboto Mono', 'Ubuntu Mono', 'DejaVu Sans Mono', monospace" font-size="20" font-weight="700" fill="#000000">devenv</text>
   <rect x="604" y="386" width="122" height="46" rx="23" fill="#0075FF"/>
   <text x="665" y="416" text-anchor="middle" font-family="'Roboto Mono', 'Ubuntu Mono', 'DejaVu Sans Mono', monospace" font-size="20" font-weight="700" fill="#FFFFFF">Flakes</text>
   <rect x="744" y="386" width="152" height="46" rx="23" fill="#0D330C" stroke="#04B700" stroke-width="2.5"/>
   <text x="820" y="416" text-anchor="middle" font-family="'Roboto Mono', 'Ubuntu Mono', 'DejaVu Sans Mono', monospace" font-size="20" font-weight="700" fill="#04B700">git-hooks</text>
+  </g>
 </svg>
