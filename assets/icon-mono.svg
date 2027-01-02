@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="dev icon (mono)">
+  <title>dev icon (mono)</title>
+  <defs>
+    <mask id="devCut" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="400">
+      <rect width="400" height="400" fill="#FFFFFF"/>
+      <g fill="none" stroke="#000000" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 134 90 L 96 118 L 134 146"/>
+        <path d="M 266 90 L 304 118 L 266 146"/>
+        <line x1="88" y1="304" x2="146" y2="304"/>
+      </g>
+      <g fill="none" stroke="#000000" stroke-width="14" stroke-linecap="round">
+        <line x1="268" y1="246" x2="256" y2="318"/>
+        <line x1="306" y1="246" x2="294" y2="318"/>
+        <line x1="246" y1="268" x2="316" y2="268"/>
+        <line x1="240" y1="296" x2="310" y2="296"/>
+      </g>
+    </mask>
+  </defs>
+  <g mask="url(#devCut)">
+    <rect x="44" y="44" width="144" height="144" rx="34" fill="#FFFFFF"/>
+    <rect x="212" y="44" width="144" height="144" rx="34" fill="#FFFFFF"/>
+    <rect x="44" y="212" width="144" height="144" rx="34" fill="#FFFFFF"/>
+    <rect x="212" y="212" width="144" height="144" rx="34" fill="#FFFFFF"/>
+  </g>
+</svg>

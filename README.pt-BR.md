@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+    <img src="./assets/banner-dark.svg" alt="dev — Templates Nix flake e devenv prontos para agentes" width="100%" />
+  </picture>
+</p>
+
 # Ambientes Pessoais de Desenvolvimento
 
 [English](./README.md)
